@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+venv/
+.env
+env/
+
+# VS Code
+.vscode/
+
+# Local Python environment
+.python-version
+
+# Lock files
+uv.lock
+
+#temp files
+temp_*
+
